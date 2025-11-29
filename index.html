@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Convert JavaScript object into JSON string and send it to server.</h2>
+    <p id="result"></p>
+    <script>
+        var object = {
+            name: "Aaditya",
+            age: 15,
+            grade: 10,
+        }
+        document.getElementById("result").innerHTML = object.name;
+        var stringobject = JSON.stringify(object)
+        document.write(typeof stringobject);
+        document.write("<br>")
+
+        var newobject = JSON.parse(stringobject);
+        document.write(typeof (newobject))
+
+    </script>
+</body>
+
+</html>
